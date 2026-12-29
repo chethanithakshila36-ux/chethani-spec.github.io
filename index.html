@@ -27,13 +27,13 @@
   --r:14px;--max:1160px;color-scheme:light;
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
 }
-/* Theme 2: Dark Navy + Gold */
+/* Theme 2: Purple-Blue + Rose */
 :root[data-theme="dark"]{
-  --bg:#07111F;--bg2:#0C1B2A;--card:#10243A;--head:#F5F7FA;--deep:#07111F;
-  --accent:#D4AF37;--accent2:#E6C66B;--on:#07111F;--text:#F5F7FA;--muted:#A8B5C5;--line:#243A50;
-  --soft:rgba(212,175,55,.1);--shadow:0 10px 30px rgba(0,0,0,.35);--glow:0 0 26px rgba(212,175,55,.16);
-  --hdr:rgba(7,17,31,.88);--hero:radial-gradient(60% 70% at 85% 10%,rgba(212,175,55,.14),transparent 70%);
-  --grad:linear-gradient(120deg,#E6C66B,#D4AF37);--ring:linear-gradient(135deg,#D4AF37,#E6C66B 60%,#243A50);color-scheme:dark;
+  --bg:#0E0C1F;--bg2:#141129;--card:#1B1736;--head:#F6F4FF;--deep:#0E0C1F;
+  --accent:#A79BFF;--accent2:#F0A3BF;--on:#0E0C1F;--text:#EFEDFA;--muted:#B3AECD;--line:#332D5C;
+  --soft:rgba(167,155,255,.11);--shadow:0 10px 30px rgba(0,0,0,.35);--glow:0 0 26px rgba(167,155,255,.16);
+  --hdr:rgba(14,12,31,.88);--hero:radial-gradient(60% 70% at 85% 10%,rgba(167,155,255,.17),transparent 70%),radial-gradient(45% 55% at 8% 90%,rgba(240,163,191,.1),transparent 70%);
+  --grad:linear-gradient(120deg,#8EA2FF,#B79BF5 55%,#F0A3BF);--ring:linear-gradient(135deg,#8EA2FF,#B79BF5 40%,#F0A3BF 70%,#332D5C);color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));-webkit-text-size-adjust:100%}
@@ -146,7 +146,7 @@ input[aria-invalid=true],textarea[aria-invalid=true]{border-color:#DC2626}
 
 /* Footer & floating */
 footer{background:var(--deep);color:#C9D6E6;padding:48px 0 28px}
-:root[data-theme="dark"] footer{background:#050C17;border-top:1px solid var(--line)}
+:root[data-theme="dark"] footer{background:#090716;border-top:1px solid var(--line)}
 footer h3{color:#fff}footer a{color:#C9D6E6;text-decoration:none}footer a:hover{color:var(--accent2)}
 .foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}.foot ul{list-style:none;padding:0}.foot small{display:block;margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);color:#8FA2B8}
 footer .off{color:#8FA2B8}
@@ -186,8 +186,8 @@ footer .off{color:#8FA2B8}
       </ul>
     </nav>
     <div class="seg" role="group" aria-label="Colour theme">
-      <button type="button" data-theme-btn="light" aria-pressed="true" title="White + Navy theme">White</button>
-      <button type="button" data-theme-btn="dark" aria-pressed="false" title="Dark Navy + Gold theme">Gold</button>
+      <button type="button" data-theme-btn="light" aria-pressed="true" title="White + Navy theme">Light</button>
+      <button type="button" data-theme-btn="dark" aria-pressed="false" title="Dark Purple-Blue + Rose theme">Dark</button>
     </div>
     <button id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu">☰</button>
   </div>
@@ -276,7 +276,7 @@ footer .off{color:#8FA2B8}
 
 <section id="projects" aria-labelledby="proj-h">
   <div class="wrap">
-    <div class="sec-head"><p class="eyebrow">Featured Projects</p><h2 id="proj-h">Academic projects</h2><p>All eight are group academic projects. Personal contributions are stated per project, and placeholders mark what is still to be filled in.</p></div>
+    <div class="sec-head"><p class="eyebrow">Featured Projects</p><h2 id="proj-h">Academic projects</h2><p>These twelve academic projects include group and coursework work. Personal contributions are stated per project, and placeholders mark what is still to be filled in.</p></div>
     <div class="toolbar"><div id="filters" class="toolbar" role="group" aria-label="Filter projects by category"></div>
       <label for="sort" class="hp" style="display:none">Sort</label>
       <select id="sort" aria-label="Sort projects"><option value="default">Sort: Default</option><option value="az">Sort: A–Z</option><option value="cat">Sort: Category</option></select></div>
@@ -367,11 +367,11 @@ const SITE = {
 };
 
 const SKILLS = {
-  'Programming Languages': ['Python', 'Java', 'JavaScript', 'C++'],
-  'Web Development': ['HTML5', 'CSS3', 'JavaScript', 'PHP', 'Node.js'],
-  'AI & Machine Learning': ['Machine Learning', 'Data Preprocessing', 'Exploratory Data Analysis', 'Data Analysis', 'Regression', 'Classification', 'Clustering', 'Scikit-learn', 'Image Processing', 'Computer Vision', 'OpenCV', 'AI-based Recommendation Systems', 'Prolog-based Reasoning'],
-  'Databases': ['MySQL', 'MongoDB', 'NoSQL', 'Firebase', 'SQLite'],
-  'Tools & Technologies': ['Git', 'GitHub', 'Visual Studio Code', 'Jupyter Notebook', 'Google Colab', 'Streamlit', 'Arduino IDE']
+  'Programming Languages': ['Python', 'Java', 'JavaScript', 'C++', 'R'],
+  'Web Development': ['HTML5', 'CSS3', 'JavaScript', 'PHP', 'Node.js', 'React', 'Express.js'],
+  'AI & Machine Learning': ['Machine Learning', 'Data Preprocessing', 'Exploratory Data Analysis', 'Data Analysis', 'Regression', 'Classification', 'Clustering', 'Scikit-learn', 'Image Processing', 'Computer Vision', 'OpenCV', 'AI-based Recommendation Systems', 'Prolog-based Reasoning', 'Feature Engineering', 'Model Evaluation', 'Random Forest', 'Ridge Regression', 'Statistical Hypothesis Testing', 'MediaPipe', 'scikit-image'],
+  'Databases': ['MySQL', 'MongoDB', 'NoSQL', 'Firebase', 'SQLite', 'MongoDB Atlas', 'Mongoose', 'Database Design'],
+  'Tools & Technologies': ['Git', 'GitHub', 'Visual Studio Code', 'Jupyter Notebook', 'Google Colab', 'Streamlit', 'Arduino IDE', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Plotly', 'RStudio', 'Twilio', 'ESP32']
 };
 
 const FILTERS = [['all', 'All Projects'], ['ai', 'Artificial Intelligence'], ['ml', 'Machine Learning'], ['ds', 'Data Science'], ['web', 'Web Development'], ['java', 'Java Applications'], ['iot', 'IoT & Robotics']];
@@ -389,7 +389,7 @@ const PROJECTS = [
     tech: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'SciPy', 'Matplotlib', 'Seaborn', 'Ridge Regression', 'Random Forest'],
     contribution: null,
     results: ['Ridge Regression: log-scale R² 0.598 · real-scale R² 0.142 · MAE LKR 80,752,238', 'Random Forest: log-scale R² 0.779 · real-scale R² 0.377 · MAE LKR 54,704,922', 'Random Forest performed better than Ridge Regression in this project', 'Property size has a strong positive relationship with price', 'Property type and swimming pool availability each have a statistically significant relationship with price'],
-    github: null, live: null, images: []
+    github: 'https://github.com/chethanithakshila36-ux/Sri-Lankan-real-estate-prices/tree/main', live: null, images: []
   },
   {
     id: 'mall-segmentation', title: 'Mall Customer Segmentation',
@@ -415,7 +415,7 @@ const PROJECTS = [
     tech: ['HTML5', 'CSS3', 'JavaScript ES6', 'Node.js', 'Express.js', 'SWI-Prolog', 'SQLite', 'VS Code', 'Git', 'GitHub', 'npm'],
     contribution: ['Designed the database structure', 'Worked with student profile data', 'Worked with SQLite', 'Participated in application testing'],
     contribNote: 'Database Design & Testing. Other parts of this collaborative project were built by my teammates.',
-    results: [], github: null, live: null, images: []
+    results: [], github: 'https://github.com/abhimani-konara/student-course-advisor', live: null, images: []
   },
   {
     id: 'bookhub', title: 'BookHub: Second-Hand Book Marketplace',
@@ -440,7 +440,7 @@ const PROJECTS = [
     tech: ['Java', 'Java Swing', 'OOP', 'ArrayList', 'Layered Architecture'],
     contribution: ['Cart system', 'Order placement', 'Order cancellation', 'Refund logic', 'Wallet top-up requests'],
     contribNote: 'These modules are my personal contribution to this group project.',
-    results: [], github: null, live: null, images: []
+    results: [], github: 'https://github.com/chethanithakshila36-ux/smart-canteen-ordering-system', live: null, images: []
   },
   {
     id: 'crop-robot', title: 'Smart Crop Health Ground Robot',
@@ -451,7 +451,7 @@ const PROJECTS = [
     method: ['Sensor interfacing on an ESP32 microcontroller', 'Obstacle detection with safe stopping and line-following navigation', 'Cloud data communication through Firebase'],
     features: [['Capabilities', ['Real-time soil moisture, temperature and humidity monitoring', 'Obstacle detection and safe stopping', 'Line-following navigation', 'Cloud-based sensor monitoring']], ['Skills gained', ['Embedded C/C++ and ESP32 development', 'Sensor interfacing and IoT integration', 'Hardware–software integration, robotics and teamwork']]],
     tech: ['ESP32', 'DHT11', 'Soil Moisture Sensor', 'HC-SR04', 'IR Sensors', 'Servo Motor', 'Motor Driver', '4WD Chassis', 'Solar Demo Module', 'Firebase'],
-    contribution: null, results: [], github: null, live: null, images: []
+    contribution: null, results: [], github: null, linkedin: 'https://www.linkedin.com/feed/update/urn:li:activity:7467411415406911488/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGPtt_sBKYWGxEwGG9uvvTKJP42yenvTKCg', live: null, images: []
   },
   {
     id: 'student-performance', title: 'Student Academic Performance Analysis',
@@ -464,7 +464,7 @@ const PROJECTS = [
     tech: ['R', 'RStudio', 'R Markdown', 'dplyr', 'ggplot2'],
     contribution: null,
     results: ['ANOVA: F = 5.275, p = 0.006 (significant difference in performance across attendance-based groups)', 'One-sample t-test: t = −8.003, p < 0.001', 'Chi-square: χ² = 2.82, p = 0.985 (no significant association between gender and parent education in this dataset)'],
-    github: null, live: null, images: []
+    github: 'https://github.com/chethanithakshila36-ux/Statistical-Group-Work', live: null, images: []
   },
   {
     id: 'stack-queue', title: 'Stack & Queue: Real-World Implementations in Java',
@@ -475,8 +475,12 @@ const PROJECTS = [
     method: ['Generics and OOP design', 'Time complexity analysis', 'Edge-case handling for empty stack and empty queue'],
     features: [['Photo Filter Application (Stack, LIFO)', ['Apply image filters', 'Undo recently applied filters', 'Preview the most recent filter']], ['Café Order Queue (Deque / ArrayDeque, FIFO)', ['Manage walk-in orders', 'Prioritise mobile pre-orders', 'Process the next order']]],
     tech: ['Java', 'Stack', 'Queue', 'Deque', 'ArrayDeque', 'Generics', 'OOP'],
-    contribution: null, results: [], github: null, live: null, images: []
-  }
+    contribution: null, results: [], github: 'https://github.com/chethanithakshila36-ux/Data-tructure-Group-Work-', live: null, images: []
+  },
+  {"id": "weathercast", "title": "WeatherCast AI: ML-Based Maximum Temperature Prediction", "cats": ["ml", "ds"], "label": "Machine Learning / Regression", "meta": "Started as a machine learning group coursework notebook, then deployed as a Streamlit app.", "summary": "Streamlit web app that predicts a day’s maximum temperature from minimum temperature, precipitation and date.", "problem": "Turn a notebook model into an application people can use, without data leakage.", "method": ["Data cleaning and preprocessing", "Exploratory Data Analysis", "Feature engineering", "Linear Regression and Random Forest Regression", "Evaluation with MAE, RMSE and R²", "MeanTemp excluded because it is derived from the target (data leakage)"], "features": [["App features", ["Interactive prediction dashboard", "Model comparison and feature importance"]]], "tech": ["Python", "Streamlit", "Scikit-learn", "Linear Regression", "Random Forest", "Jupyter Notebook"], "contribution": null, "contribNote": "", "results": ["Original notebook model (minimum temperature only): R² 0.774"], "github": "https://github.com/chethanithakshila36-ux/weathercast-ai", "live": null, "images": [], "badge": "Academic project"},
+  {"id": "palm-auth", "title": "Palm-Based Biometric Authentication System", "cats": ["ai"], "label": "Computer Vision / Image Processing", "meta": "Module: Digital Image Processing · NIBM KIC", "summary": "Palm verification app built with classical computer vision instead of a ready-made recognition service.", "problem": "Verify a person’s identity from palm features. This is a small proof of concept: a printed photo could spoof it, and there is no liveness detection.", "method": ["MediaPipe hand landmarks to detect, align and crop the palm region", "Grayscale, Gaussian blur and CLAHE enhancement", "Palm-line density (black-hat morphology and Otsu) and uniform LBP histograms", "Cosine similarity with score fusion; threshold calibrated by leave-one-out, separate from the test set"], "features": [["App features", ["Enrollment and 1:1 verification", "Processing-stage visualisation and audit log", "Template deletion; only numeric templates are stored"]]], "tech": ["Python", "OpenCV", "MediaPipe", "scikit-image", "Streamlit", "SQLite"], "contribution": null, "contribNote": "", "results": ["Held-out test (22 genuine, 220 impostor attempts, 11 consenting participants): the fused system made no errors", "Each method alone made errors, and fusion fixed both", "The dataset is too small to say anything about real-world security"], "github": "https://github.com/chethanithakshila36-ux/plam-authentication-app/tree/main", "live": null, "images": [], "badge": "Academic project"},
+  {"id": "loyalty360", "title": "Loyalty360: Multi-Tenant Loyalty SaaS Platform", "cats": ["web"], "label": "Full-Stack Web Development / NoSQL", "meta": "NIBM Higher Diploma NoSQL Hackathon · Team of five", "summary": "Platform where businesses run points-based rewards programmes, with strict separation of each business’s data.", "problem": "Let many businesses manage customer loyalty on one platform while each sees only its own data.", "method": ["Node.js and Express backend, React frontend", "MongoDB Atlas with Mongoose", "Polar sandbox billing and Twilio WhatsApp/SMS messages"], "features": [["Features", ["Admin, business owner, cashier and customer roles", "Cashier POS for purchases, points and redemptions", "Owner dashboard with rules, rewards and analytics"]]], "tech": ["Node.js", "Express.js", "React", "MongoDB Atlas", "Mongoose", "Polar", "Twilio"], "contribution": ["Designed the MongoDB schema, indexes and unique constraints", "Built the points engine with multi-document transactions and idempotency keys", "Implemented redemption with an atomic balance check and deduction", "Wrote rewards, loyalty rules and analytics services with aggregation pipelines", "Created seed data and a demo reset script"], "contribNote": "My role: Database and Points (Role B).", "results": [], "github": "https://github.com/PasinAbe/loyalty360", "live": null, "images": [], "badge": "Group academic project"},
+  {"id": "stock-agent", "title": "Property-Aware Intelligent Agent for Explainable Univariate Stock Direction Prediction", "cats": ["ai", "ml", "ds"], "label": "Artificial Intelligence / Financial Time Series", "meta": "Final year group research project · Colombo Stock Exchange · Research and development in progress", "summary": "In-progress research on predicting next-day stock price direction from historical closing prices, using a meta-agent that selects models and can abstain.", "problem": "Investigate how predictable next-day price movements are in the Colombo Stock Exchange.", "method": ["Random Forest, LSTM and GRU models with lag and rolling features", "Meta-agent for model selection by time-series properties and market regime", "Conformal prediction and ensemble-based uncertainty (being explored)", "SHAP and permutation feature importance"], "features": [["Planned dashboard pages", ["Home", "Prediction and Confidence", "Explainability", "Method and Disclaimer"]]], "tech": ["Python", "Scikit-learn", "TensorFlow/Keras", "Streamlit", "Plotly", "SHAP", "Pandas", "NumPy"], "contribution": ["Machine learning and deep learning models", "Intelligent meta-agent with abstention", "Uncertainty estimation and Explainable AI", "Streamlit dashboard"], "contribNote": "Member 2: Machine Learning, AI Agent and Dashboard Developer. Work is in progress and the technology list is the planned stack.", "results": [], "github": "https://github.com/chethanithakshila36-ux/stock-agent", "live": null, "images": [], "badge": "Group research project"}
 ];
 </script>
 <script>/* Chethani Thakshila – portfolio behaviour. Content lives in data.js */
@@ -493,7 +497,7 @@ const PROJECTS = [
     document.documentElement.dataset.theme = t;
     store.set('theme', t);
     $$('[data-theme-btn]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.themeBtn === t)));
-    $('meta[name=theme-color]').content = t === 'dark' ? '#07111F' : '#FFFFFF';
+    $('meta[name=theme-color]').content = t === 'dark' ? '#0E0C1F' : '#FFFFFF';
   }
   $$('[data-theme-btn]').forEach(b => b.addEventListener('click', () => setTheme(b.dataset.themeBtn)));
   setTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
@@ -586,7 +590,7 @@ const PROJECTS = [
           <h3>${esc(p.title)}</h3>
           <p>${esc(p.summary)}</p>
           ${tagList(p.tech.slice(0, 5))}
-          ${p.github ? `<div class="actions">${p.github ? btn(p.github, 'GitHub', 'ghost') : ''}</div>` : ''}
+          ${p.github || p.linkedin ? `<div class="actions">${btn(p.github, 'GitHub', 'ghost')}${btn(p.linkedin, 'Check LinkedIn', 'ghost')}</div>` : ''}
         </div>
       </article>`).join('');
     $$('[data-open]', grid).forEach(b => b.addEventListener('click', () => openProject(b.dataset.open)));
@@ -611,7 +615,7 @@ const PROJECTS = [
       : [1, 2, 3].map(n => `<figure class="ph shot">Screenshot ${n} placeholder</figure>`).join('');
     $('#dialogBody').innerHTML = `
       <p class="eyebrow">${esc(p.label)}</p><h3 id="dialogTitle">${esc(p.title)}</h3>
-      <p class="badge">Group academic project</p>${p.meta ? `<p class="meta">${esc(p.meta)}</p>` : ''}
+      <p class="badge">${esc(p.badge || 'Group academic project')}</p>${p.meta ? `<p class="meta">${esc(p.meta)}</p>` : ''}
       ${block('Overview', `<p>${esc(p.summary)}</p>`)}
       ${block('Problem being solved', `<p>${esc(p.problem)}</p>`)}
       ${block('Methodology & implementation', ul(p.method))}
@@ -620,7 +624,7 @@ const PROJECTS = [
       ${contrib}
       ${p.results.length ? block('Results', ul(p.results)) : ''}
       ${block('Screenshots', `<div class="gallery">${shots}</div>`)}
-      <div class="actions">${btn(p.github, 'GitHub Repository', 'primary')}</div>`;
+      <div class="actions">${btn(p.github, 'GitHub Repository', 'primary')}${btn(p.linkedin, 'Check LinkedIn', 'primary')}</div>`;
     dlg.showModal();
   }
   $('#dialogClose').addEventListener('click', () => dlg.close());
